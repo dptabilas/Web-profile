@@ -1,0 +1,39 @@
+{
+  "name": "Diane P. Tabilas",
+  "bio": "A creative web developer inspired by sakura blossoms, soft pastel aesthetics, and cozy vibes. Coding with coffee in hand and ideas in bloom!",
+  "image": "dian.jpg",
+  "skills": [
+    { "name": "HTML & CSS", "level": "95%" },
+    { "name": "JavaScript", "level": "85%" },
+    { "name": "React.js", "level": "75%" },
+    { "name": "Figma / UI Design", "level": "80%" },
+    { "name": "Photoshop / Illustrator", "level": "70%" }
+  ],
+  "hobbies": [
+    "Sketching Sakura Illustrations",
+    "Baking Cute Pastry Treats",
+    "Photography of Blossoms",
+    "DIY Crafts & Decorations",
+    "Reading Cozy Manga"
+  ],
+  "projects": [
+    {
+      "title": "Sakura Blog",
+      "description": "Sharing pastel-themed illustrations, sketches, and aesthetic Sakura photography.",
+      "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+      "link": "#"
+    },
+    {
+      "title": "Pastel Art Portfolio",
+      "description": "Digital pastel drawings, hand-lettered quotes, and soft color artwork inspired by sakura.",
+      "image": "https://images.unsplash.com/photo-1611095973516-7ffb11652c33?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+      "link": "#"
+    },
+    {
+      "title": "DIY Sakura Crafts",
+      "description": "Handmade decorations, stationery, and home projects featuring soft pink and pastel themes.",
+      "image": "https://images.unsplash.com/photo-1611162617218-40a3f6b0b8cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+      "link": "#"
+    }
+  ]
+}
